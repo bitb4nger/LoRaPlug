@@ -97,11 +97,10 @@ Gate the pin code with `#if defined(ARDUINO_CHGAME_REV1)`.
 
 ## Before ordering
 
-1. **Check the CHGame's CN2/CN3 connector.** The CHGame docs give the pin
-   order (GND, 3.3 V, data, data, which matches Qwiic) but not the part.
-   The board assumes 1.0 mm JST SH, the Qwiic connector. If yours is
-   different, swap J1/J2's footprint and cable.
-2. **Paper-check the module footprint.** Print
+The CHGame Rev 1.5's CN2 and CN3 are Qwiic connectors (1.0 mm JST SH,
+4-pin), which this board matches; any Qwiic or STEMMA QT cable fits.
+
+**Paper-check the module footprint.** Print
    `LoRaPlug-footprint-check-1to1.pdf` at 100 % (no "fit to page"), check
    the 10 mm scale, and lay the E220-900T22S on it when it arrives: the
    castellations should sit on the pads. The footprint comes from two
