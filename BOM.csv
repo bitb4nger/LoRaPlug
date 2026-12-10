@@ -1,0 +1,14 @@
+Ref,Qty,Value,Footprint,Part,LCSC,Side,Notes
+U1,1,E220-900T22S,LoRaPlug:E220-900T22S (SMD 16x26 mm),EBYTE E220-900T22S (915 MHz),C970285,Top,Antenna on the module's IPEX socket
+U2,1,PCA9536D,SOIC-8 3.9x4.9 mm,NXP PCA9536D (I2C 4-bit IO expander at 0x41),,Back,
+Q1,1,AO3401A,SOT-23,AO3401A P-MOSFET (radio power switch),C15127,Back,
+J1,1,CN3 UART,JST SH 1.0 mm 4-pin side entry,JST SM04B-SRSS-TB,,Top,To the CHGame's CN3
+J2,1,CN2 I2C,JST SH 1.0 mm 4-pin side entry,JST SM04B-SRSS-TB,,Top,To the CHGame's CN2
+R1,1,10k,0603,Resistor 10k 1%,C25804,Back,Holds the radio on at power-up
+R2,1,10k,0603,Resistor 10k 1%,C25804,Back,M0 pull-down
+R3,1,10k,0603,Resistor 10k 1%,C25804,Back,M1 pull-down
+C1,1,47uF 6.3V,1206,Ceramic X5R 47uF 6.3V,,Back,3.3 V input bulk
+C2,1,10uF,0805,Ceramic X5R 10uF,C15850,Back,Radio supply
+C3,1,100nF,0603,Ceramic X7R 100nF,C14663,Back,Radio supply
+C4,1,100nF,0603,Ceramic X7R 100nF,C14663,Back,PCA9536 supply
+CBL,2,JST SH 4-pin cable,,1.0 mm JST SH 4-pin cable (Qwiic/STEMMA QT style) straight-through,,,Only if the CHGame's CN2/CN3 are JST SH: check first

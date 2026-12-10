@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "LoRaPlug")(type "KiCad")(uri "${KIPRJMOD}/LoRaPlug.kicad_sym")(options "")(descr "LoRaPlug parts"))
+)
