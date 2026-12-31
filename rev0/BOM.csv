@@ -1,0 +1,6 @@
+Ref,Qty,Value,Package,Part,LCSC,Notes
+U1,1,E220-900T22S,SMD 16x26 mm,EBYTE E220-900T22S (915 MHz),C970285,Antenna on the module's IPEX socket
+C1,1,47uF 6.3V,1206,Samsung CL31A476MQHNNNE,C68361,Carries transmit bursts
+C2,1,10uF,0805,Samsung CL21A106KAYNNNE,C15850,
+C3,1,100nF,0603,Samsung CL10B104KB8NNNC,C14663,
+"R1,R2",2,100k,0603,100k 1% 0603,C25803,Optional: radio sleeps when a game ignores it

@@ -12,6 +12,8 @@ E220-900T22D you use on the Rev0 boards.
 - The radio's antenna goes on **the module's own IPEX socket**. The board has
   no RF traces; the module's stamp ANT pad (pin 12) is left open.
 
+**Have a Rev0?** This board only fits Rev 1.5. The version that solders onto the Rev0 header is in [`rev0/`](rev0/).
+
 ## Files
 
 | File | What it is |
