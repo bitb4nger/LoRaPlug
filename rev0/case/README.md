@@ -14,6 +14,11 @@ About 94 x 57 x 16 mm closed. **Not test-printed yet.** The two halves only fit 
 
 The D-pad, A/B and Start/Select buttons are the original ones and are not in this folder.
 
+## Credit
+
+Based on the original CHGame Rev0 case by Kevin Bates ([bateske](https://github.com/bateske)), who designed the CHGame and
+shared the 3D print files on the Arduboy forum. The front half is a modified version of his.
+
 ## Changes from the original
 
 - Five spring clips replace the two corner tabs that snapped off. Open it at the two pry slots on the long edges.
