@@ -45,8 +45,8 @@ Upload `LoRaPlugRev0-gerbers.zip`. 2 layers, 1.6 mm, any finish. No special opti
 
 ## Case
 
-The parts reach about 7 mm above the CHGame's board, so the stock back (5.7 mm) will not close. The block
-inside the back at the power switch must be cut down too, because the arm passes over the switch.
+The parts reach about 7 mm above the CHGame's board, so the original back (5.7 mm deep) will not close. Use the case in
+[`case/`](case/), which has the depth and no block behind the power switch.
 
 ## Files
 
